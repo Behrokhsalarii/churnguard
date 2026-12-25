@@ -1,0 +1,503 @@
+{
+  "selected_model": "XGBoost",
+  "imbalance_strategy": "none",
+  "best_params": {
+    "colsample_bytree": 0.8275467623473733,
+    "learning_rate": 0.030408268396689163,
+    "max_depth": 6,
+    "min_child_weight": 6,
+    "n_estimators": 440,
+    "reg_lambda": 4.836927180682222,
+    "subsample": 0.8349262400109296
+  },
+  "tuning_cv_pr_auc": 0.46887306447670873,
+  "threshold": 0.3885860835460196,
+  "oof_expected_cost": 115702.0,
+  "test_metrics": {
+    "pr_auc": 0.4643792144507249,
+    "roc_auc": 0.682923865247285,
+    "log_loss": 0.5562441613515788,
+    "brier": 0.18700359063434108,
+    "f1": 0.41996891996892,
+    "precision": 0.4900271985494107,
+    "recall": 0.36743711760707004,
+    "balanced_accuracy": 0.6063245026670463,
+    "mcc": 0.23401077511321003,
+    "flagged_share": 0.21606268364348677
+  },
+  "bootstrap_ci_95": {
+    "roc_auc": [
+      0.6717880157544968,
+      0.6939039345670498
+    ],
+    "pr_auc": [
+      0.44792589090543056,
+      0.48386572888796797
+    ]
+  },
+  "confusion_counts_test": {
+    "true_positives": 1081,
+    "false_positives": 1125,
+    "true_negatives": 6143,
+    "false_negatives": 1861
+  },
+  "cv_summary": [
+    {
+      "model": "XGBoost",
+      "pr_auc_mean": 0.467174150828937,
+      "roc_auc_mean": 0.6840742619698543,
+      "brier_mean": 0.18677822104577874,
+      "log_loss_mean": 0.5550803119746464,
+      "pr_auc_std": 0.011384642710460129,
+      "roc_auc_std": 0.008680145692820839,
+      "n_fits": 10
+    },
+    {
+      "model": "LightGBM",
+      "pr_auc_mean": 0.46265283802394663,
+      "roc_auc_mean": 0.6795570993940224,
+      "brier_mean": 0.1876587896037812,
+      "log_loss_mean": 0.557358627548105,
+      "pr_auc_std": 0.010143052330305904,
+      "roc_auc_std": 0.008888321251103103,
+      "n_fits": 10
+    },
+    {
+      "model": "HistGradientBoosting",
+      "pr_auc_mean": 0.4605166684840419,
+      "roc_auc_mean": 0.679617941105321,
+      "brier_mean": 0.1878440925497017,
+      "log_loss_mean": 0.5576346215836535,
+      "pr_auc_std": 0.010755746565436543,
+      "roc_auc_std": 0.008998175796632833,
+      "n_fits": 10
+    },
+    {
+      "model": "Random Forest",
+      "pr_auc_mean": 0.44601191882788854,
+      "roc_auc_mean": 0.6700996672932478,
+      "brier_mean": 0.19006823148575985,
+      "log_loss_mean": 0.5630523547844707,
+      "pr_auc_std": 0.009990235657295676,
+      "roc_auc_std": 0.007923151565583533,
+      "n_fits": 10
+    },
+    {
+      "model": "Logistic Regression",
+      "pr_auc_mean": 0.3867832460039251,
+      "roc_auc_mean": 0.6183589715700126,
+      "brier_mean": 0.1979723973934948,
+      "log_loss_mean": 0.5830113849284831,
+      "pr_auc_std": 0.01157591725333881,
+      "roc_auc_std": 0.008627394339108363,
+      "n_fits": 10
+    },
+    {
+      "model": "Dummy (base rate)",
+      "pr_auc_mean": 0.28819452930842415,
+      "roc_auc_mean": 0.5,
+      "brier_mean": 0.20513844371360662,
+      "log_loss_mean": 0.6005271701369811,
+      "pr_auc_std": 4.721504159694625e-05,
+      "roc_auc_std": 0.0,
+      "n_fits": 10
+    }
+  ],
+  "ablation_summary": [
+    {
+      "strategy": "balanced",
+      "pr_auc_mean": 0.4640093496477897,
+      "pr_auc_std": 0.010909052770705955,
+      "roc_auc_mean": 0.6819451336275432,
+      "brier_mean": 0.22008527912993361
+    },
+    {
+      "strategy": "none",
+      "pr_auc_mean": 0.467174150828937,
+      "pr_auc_std": 0.011384642710460129,
+      "roc_auc_mean": 0.6840742619698543,
+      "brier_mean": 0.18677822104577874
+    }
+  ],
+  "threshold_sensitivity": [
+    {
+      "scenario": "loss=5, success=25%",
+      "gross_loss_offers": 5.0,
+      "offer_success_rate": 0.25,
+      "threshold": 0.95,
+      "expected_cost": 58844.5,
+      "precision": 1.0,
+      "recall": 0.0001699379726399864,
+      "f1": 0.00033981819726446353,
+      "flagged_share": 4.897519406420648e-05
+    },
+    {
+      "scenario": "loss=10, success=15%",
+      "gross_loss_offers": 10.0,
+      "offer_success_rate": 0.15,
+      "threshold": 0.632752259572347,
+      "expected_cost": 117638.0,
+      "precision": 0.723404255319149,
+      "recall": 0.037556291953436995,
+      "f1": 0.07140549273021002,
+      "flagged_share": 0.01496192178661508
+    },
+    {
+      "scenario": "loss=10, success=25% (base)",
+      "gross_loss_offers": 10.0,
+      "offer_success_rate": 0.25,
+      "threshold": 0.3885860835460196,
+      "expected_cost": 115702.0,
+      "precision": 0.4965986394557823,
+      "recall": 0.34735321607613223,
+      "f1": 0.4087795610219489,
+      "flagged_share": 0.20158189876827387
+    },
+    {
+      "scenario": "loss=10, success=40%",
+      "gross_loss_offers": 10.0,
+      "offer_success_rate": 0.4,
+      "threshold": 0.25497784713904065,
+      "expected_cost": 105567.0,
+      "precision": 0.38015890057977236,
+      "recall": 0.7521454669045798,
+      "f1": 0.505049352427683,
+      "flagged_share": 0.570193696892524
+    },
+    {
+      "scenario": "loss=20, success=25%",
+      "gross_loss_offers": 20.0,
+      "offer_success_rate": 0.25,
+      "threshold": 0.21405109266440073,
+      "expected_cost": 213644.0,
+      "precision": 0.35310276819046277,
+      "recall": 0.8518990568442518,
+      "f1": 0.4992654931155541,
+      "flagged_share": 0.6953008301295394
+    }
+  ],
+  "lift": [
+    {
+      "contacted_fraction": 0.05,
+      "churners_caught_share": 0.10774983004758668,
+      "precision_in_contacted": 0.6215686274509804,
+      "lift": 2.1571093427173724
+    },
+    {
+      "contacted_fraction": 0.1,
+      "churners_caught_share": 0.19884432358939497,
+      "precision_in_contacted": 0.5729676787463271,
+      "lift": 1.9884432358939497
+    },
+    {
+      "contacted_fraction": 0.2,
+      "churners_caught_share": 0.349762066621346,
+      "precision_in_contacted": 0.5039177277179236,
+      "lift": 1.7488103331067302
+    },
+    {
+      "contacted_fraction": 0.3,
+      "churners_caught_share": 0.4673691366417403,
+      "precision_in_contacted": 0.4489063010120797,
+      "lift": 1.5578971221391342
+    },
+    {
+      "contacted_fraction": 0.5,
+      "churners_caught_share": 0.6913664174031271,
+      "precision_in_contacted": 0.39843290891283056,
+      "lift": 1.3827328348062542
+    }
+  ],
+  "subgroups": [
+    {
+      "slice": "age_band",
+      "level": "AgeHH1 35-54",
+      "n": 3966,
+      "churn_rate": 0.2796268280383258,
+      "pr_auc": 0.46947472708557564,
+      "recall_at_threshold": 0.3462578899909829,
+      "flag_rate": 0.19641956631366617
+    },
+    {
+      "slice": "age_band",
+      "level": "AgeHH1 <=34",
+      "n": 4818,
+      "churn_rate": 0.3080116230801162,
+      "pr_auc": 0.47534436233963817,
+      "recall_at_threshold": 0.40700808625336926,
+      "flag_rate": 0.25529265255292655
+    },
+    {
+      "slice": "age_band",
+      "level": "AgeHH1 >=55",
+      "n": 1233,
+      "churn_rate": 0.24249797242497972,
+      "pr_auc": 0.39811498426751724,
+      "recall_at_threshold": 0.2508361204013378,
+      "flag_rate": 0.1273317112733171
+    },
+    {
+      "slice": "age_band",
+      "level": "AgeHH1 missing",
+      "n": 193,
+      "churn_rate": 0.25906735751295334,
+      "pr_auc": 0.4637720542557686,
+      "recall_at_threshold": 0.36,
+      "flag_rate": 0.20725388601036268
+    },
+    {
+      "slice": "all_customers",
+      "level": "all",
+      "n": 10210,
+      "churn_rate": 0.2881488736532811,
+      "pr_auc": 0.4643792144507249,
+      "recall_at_threshold": 0.36743711760707004,
+      "flag_rate": 0.21606268364348677
+    },
+    {
+      "slice": "marital_status",
+      "level": "No",
+      "n": 2477,
+      "churn_rate": 0.26281792490916434,
+      "pr_auc": 0.4232026456336854,
+      "recall_at_threshold": 0.3271889400921659,
+      "flag_rate": 0.18934194590230116
+    },
+    {
+      "slice": "marital_status",
+      "level": "Unknown",
+      "n": 3948,
+      "churn_rate": 0.3009118541033435,
+      "pr_auc": 0.4819764279189832,
+      "recall_at_threshold": 0.41919191919191917,
+      "flag_rate": 0.2548125633232016
+    },
+    {
+      "slice": "marital_status",
+      "level": "Yes",
+      "n": 3785,
+      "churn_rate": 0.29141347424042274,
+      "pr_auc": 0.4719328929130212,
+      "recall_at_threshold": 0.3354487760652765,
+      "flag_rate": 0.19313077939233816
+    },
+    {
+      "slice": "occupation",
+      "level": "Clerical",
+      "n": 192,
+      "churn_rate": 0.2604166666666667,
+      "pr_auc": 0.4026398788329364,
+      "recall_at_threshold": 0.34,
+      "flag_rate": 0.203125
+    },
+    {
+      "slice": "occupation",
+      "level": "Crafts",
+      "n": 317,
+      "churn_rate": 0.2555205047318612,
+      "pr_auc": 0.4364113244222788,
+      "recall_at_threshold": 0.37037037037037035,
+      "flag_rate": 0.20189274447949526
+    },
+    {
+      "slice": "occupation",
+      "level": "Other",
+      "n": 7518,
+      "churn_rate": 0.29103484969406757,
+      "pr_auc": 0.46539620486645616,
+      "recall_at_threshold": 0.3802559414990859,
+      "flag_rate": 0.2269220537376962
+    },
+    {
+      "slice": "occupation",
+      "level": "Professional",
+      "n": 1754,
+      "churn_rate": 0.29418472063854045,
+      "pr_auc": 0.48917555288910364,
+      "recall_at_threshold": 0.32558139534883723,
+      "flag_rate": 0.18700114025085518
+    },
+    {
+      "slice": "occupation",
+      "level": "Retired",
+      "n": 143,
+      "churn_rate": 0.15384615384615385,
+      "pr_auc": 0.24435838434451113,
+      "recall_at_threshold": 0.18181818181818182,
+      "flag_rate": 0.11188811188811189
+    },
+    {
+      "slice": "occupation",
+      "level": "Self",
+      "n": 187,
+      "churn_rate": 0.2727272727272727,
+      "pr_auc": 0.5373163301225242,
+      "recall_at_threshold": 0.37254901960784315,
+      "flag_rate": 0.17647058823529413
+    },
+    {
+      "slice": "prizm_segment",
+      "level": "Other",
+      "n": 4914,
+      "churn_rate": 0.2849002849002849,
+      "pr_auc": 0.4666826288923034,
+      "recall_at_threshold": 0.38142857142857145,
+      "flag_rate": 0.22405372405372406
+    },
+    {
+      "slice": "prizm_segment",
+      "level": "Rural",
+      "n": 509,
+      "churn_rate": 0.3104125736738703,
+      "pr_auc": 0.5086091656959346,
+      "recall_at_threshold": 0.5063291139240507,
+      "flag_rate": 0.30844793713163066
+    },
+    {
+      "slice": "prizm_segment",
+      "level": "Suburban",
+      "n": 3236,
+      "churn_rate": 0.28213844252163167,
+      "pr_auc": 0.4435665760543346,
+      "recall_at_threshold": 0.32968236582694416,
+      "flag_rate": 0.19283065512978986
+    },
+    {
+      "slice": "prizm_segment",
+      "level": "Town",
+      "n": 1551,
+      "churn_rate": 0.3036750483558994,
+      "pr_auc": 0.4898298304533697,
+      "recall_at_threshold": 0.3524416135881104,
+      "flag_rate": 0.20889748549323017
+    }
+  ],
+  "permutation_top10": [
+    {
+      "feature": "PercChangeMinutes",
+      "pr_auc_drop_mean": 0.07626088961890136,
+      "pr_auc_drop_std": 0.009255167339954129,
+      "baseline_pr_auc": 0.4677972340905884
+    },
+    {
+      "feature": "MonthlyMinutes",
+      "pr_auc_drop_mean": 0.07187336727314038,
+      "pr_auc_drop_std": 0.0026446022133533756,
+      "baseline_pr_auc": 0.4677972340905884
+    },
+    {
+      "feature": "MonthsInService",
+      "pr_auc_drop_mean": 0.03333571302207,
+      "pr_auc_drop_std": 0.0017007598879805025,
+      "baseline_pr_auc": 0.4677972340905884
+    },
+    {
+      "feature": "CurrentEquipmentDays",
+      "pr_auc_drop_mean": 0.0312517238570356,
+      "pr_auc_drop_std": 0.001628806477579405,
+      "baseline_pr_auc": 0.4677972340905884
+    },
+    {
+      "feature": "TotalRecurringCharge",
+      "pr_auc_drop_mean": 0.014949537834445803,
+      "pr_auc_drop_std": 0.003115132459546729,
+      "baseline_pr_auc": 0.4677972340905884
+    },
+    {
+      "feature": "CreditRating",
+      "pr_auc_drop_mean": 0.010273305853450801,
+      "pr_auc_drop_std": 0.0015418040989957746,
+      "baseline_pr_auc": 0.4677972340905884
+    },
+    {
+      "feature": "PercChangeRevenues",
+      "pr_auc_drop_mean": 0.008266145170659989,
+      "pr_auc_drop_std": 0.0012832178006012183,
+      "baseline_pr_auc": 0.4677972340905884
+    },
+    {
+      "feature": "UniqueSubs",
+      "pr_auc_drop_mean": 0.007270290659210328,
+      "pr_auc_drop_std": 0.0003981497103754357,
+      "baseline_pr_auc": 0.4677972340905884
+    },
+    {
+      "feature": "CustomerCareCalls",
+      "pr_auc_drop_mean": 0.00389813504400253,
+      "pr_auc_drop_std": 0.0003279672491554729,
+      "baseline_pr_auc": 0.4677972340905884
+    },
+    {
+      "feature": "PeakCallsInOut",
+      "pr_auc_drop_mean": 0.003240786533726799,
+      "pr_auc_drop_std": 0.002567151126438426,
+      "baseline_pr_auc": 0.4677972340905884
+    }
+  ],
+  "shap_top10": [
+    {
+      "feature": "CurrentEquipmentDays",
+      "mean_abs_shap": 0.2939344737594947,
+      "share": 0.17559088005777884
+    },
+    {
+      "feature": "MonthlyMinutes",
+      "mean_abs_shap": 0.19994200928037753,
+      "share": 0.1194415643766522
+    },
+    {
+      "feature": "MonthsInService",
+      "mean_abs_shap": 0.17397011351634137,
+      "share": 0.10392644641295436
+    },
+    {
+      "feature": "PercChangeMinutes",
+      "mean_abs_shap": 0.16535741294125184,
+      "share": 0.09878138243215868
+    },
+    {
+      "feature": "UniqueSubs",
+      "mean_abs_shap": 0.08989742976814159,
+      "share": 0.053703019608500255
+    },
+    {
+      "feature": "CreditRating",
+      "mean_abs_shap": 0.08623641099098313,
+      "share": 0.05151599642347807
+    },
+    {
+      "feature": "TotalRecurringCharge",
+      "mean_abs_shap": 0.08003865161558497,
+      "share": 0.04781357251520604
+    },
+    {
+      "feature": "OverageMinutes",
+      "mean_abs_shap": 0.07470549584453692,
+      "share": 0.044627646402674644
+    },
+    {
+      "feature": "AgeHH1",
+      "mean_abs_shap": 0.06564088546823586,
+      "share": 0.03921262007725655
+    },
+    {
+      "feature": "DroppedCalls",
+      "mean_abs_shap": 0.06057670045920531,
+      "share": 0.03618737199683345
+    }
+  ],
+  "holdout_scoring_summary": {
+    "n_customers": 20000,
+    "mean_churn_probability": 0.2890434363837412,
+    "median_churn_probability": 0.2780173018574715,
+    "flagged_at_threshold_share": 0.21655,
+    "risk_tier_counts": {
+      "Medium": 10958,
+      "High": 5366,
+      "Low": 3200,
+      "Critical": 476
+    },
+    "note": "Unlabelled file: distribution check only, no metric claimed."
+  },
+  "fast_mode": false
+}

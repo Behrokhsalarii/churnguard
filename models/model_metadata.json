@@ -1,0 +1,77 @@
+{
+  "model_version": "1.0.0",
+  "trained_at_utc": "2026-12-25T17:18:43.624005+00:00",
+  "selected_model": "XGBoost",
+  "imbalance_strategy": "none",
+  "best_params": {
+    "colsample_bytree": 0.8275467623473733,
+    "learning_rate": 0.030408268396689163,
+    "max_depth": 6,
+    "min_child_weight": 6,
+    "n_estimators": 440,
+    "reg_lambda": 4.836927180682222,
+    "subsample": 0.8349262400109296
+  },
+  "threshold": 0.3885860835460196,
+  "threshold_policy": {
+    "cost_false_negative": 10.0,
+    "cost_false_positive": 1.0,
+    "offer_success_rate": 0.25,
+    "selected_on": "calibrated out-of-fold predictions, training portion only"
+  },
+  "primary_metric": "pr_auc",
+  "test_metrics": {
+    "pr_auc": 0.4643792144507249,
+    "roc_auc": 0.682923865247285,
+    "log_loss": 0.5562441613515788,
+    "brier": 0.18700359063434108,
+    "f1": 0.41996891996892,
+    "precision": 0.4900271985494107,
+    "recall": 0.36743711760707004,
+    "balanced_accuracy": 0.6063245026670463,
+    "mcc": 0.23401077511321003,
+    "flagged_share": 0.21606268364348677
+  },
+  "bootstrap_ci_95": {
+    "roc_auc": [
+      0.6717880157544968,
+      0.6939039345670498
+    ],
+    "pr_auc": [
+      0.44792589090543056,
+      0.48386572888796797
+    ]
+  },
+  "confusion_counts_test": {
+    "true_positives": 1081,
+    "false_positives": 1125,
+    "true_negatives": 6143,
+    "false_negatives": 1861
+  },
+  "dataset": {
+    "train_file": "data/raw/cell2celltrain.csv",
+    "sha256": "3f6b8ff0b8e8f5975aa0de9f1f54967e6c8cb867a9bec6cbb64f4c8990f9a645",
+    "n_train": 40837,
+    "n_test": 10210,
+    "train_churn_rate": 0.288194529470823,
+    "test_churn_rate": 0.2881488736532811
+  },
+  "cv_protocol": {
+    "splits": 5,
+    "repeats": 2,
+    "test_touched_once_after_freeze": true
+  },
+  "library_versions": {
+    "scikit-learn": "1.6.1",
+    "numpy": "2.3.5",
+    "pandas": "2.2.3",
+    "xgboost": "3.5.0",
+    "lightgbm": "4.7.0",
+    "shap": "0.54.1",
+    "joblib": "1.5.3",
+    "fastapi": "0.168.5",
+    "pydantic": "2.14.4",
+    "python": "3.13.18"
+  },
+  "fast_mode": false
+}

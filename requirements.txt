@@ -1,0 +1,17 @@
+# Runtime + training dependencies (exact pins tested end-to-end).
+# Supported interpreters: Python 3.12 and 3.13 (see .github/workflows/ci.yml).
+numpy==2.3.5
+pandas==2.2.3
+scipy==1.17.1
+scikit-learn==1.6.1
+xgboost==3.5.0
+lightgbm==4.7.0
+shap==0.54.1
+joblib==1.5.3
+matplotlib==3.11.2
+PyYAML==6.0.4
+
+# Serving
+fastapi==0.168.5
+uvicorn==0.58.0
+pydantic==2.14.4

@@ -1,0 +1,26 @@
+# ChurnGuard experiment configuration.
+# Every protocol choice that affects a reported number lives here.
+seed: 42
+test_size: 0.20          # stratified hold-out, touched ONCE at the very end
+cv_splits: 5             # StratifiedKFold on the training portion only
+cv_repeats: 2            # RepeatedStratifiedKFold: 5 folds x 2 repeats = 10 fits/model
+primary_metric: pr_auc   # average precision: right choice under 28.8% prevalence
+tuning_candidates: 12    # RandomizedSearchCV draws for the winning model family
+bootstrap_replicates: 1000
+
+# Business-cost assumptions used ONLY to pick the operating threshold on
+# out-of-fold training predictions (units: one retention offer = 1).
+# A lost customer destroys 10 offer-units of gross value; a contacted
+# would-be churner is saved with probability 0.25. These are explicit,
+# replaceable planning assumptions -- sensitivity to both is reported.
+costs:
+  false_negative: 10.0
+  false_positive: 1.0
+  offer_success_rate: 0.25
+
+paths:
+  train_csv: data/raw/cell2celltrain.csv
+  holdout_csv: data/raw/cell2cellholdout.csv
+  model: models/churn_model.joblib
+  metadata: models/model_metadata.json
+  reports_dir: reports

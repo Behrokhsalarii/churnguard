@@ -1,0 +1,13 @@
+{
+  "n_customers": 20000,
+  "mean_churn_probability": 0.2890434363837412,
+  "median_churn_probability": 0.2780173018574715,
+  "flagged_at_threshold_share": 0.21655,
+  "risk_tier_counts": {
+    "Medium": 10958,
+    "High": 5366,
+    "Low": 3200,
+    "Critical": 476
+  },
+  "note": "Unlabelled file: distribution check only, no metric claimed."
+}
